@@ -1629,7 +1629,7 @@
       "A",
       "D"
     ],
-    "explanation": "AWS documentation provides comprehensive technical guides and API references for all AWS services at no cost and is freely accessible to any user, and AWS discussion forums allow any user to post questions and share knowledge about AWS services at no charge. Both are free security resources.\nAWS Support Center provides technical case support that requires a paid support plan to submit cases, and while some basic content is available for free, the case submission feature for getting direct engineering assistance is not a free resource available to all users without a qualifying support plan. AWS Managed Services provides ongoing management of AWS infrastructure on behalf of enterprise customers for a fee, and is a paid service rather than a free security resource available to any user. Amazon Inspector is an automated vulnerability assessment service that requires configuration and generates findings, and while there is a free trial period, it is a paid service rather than a free resource available to all users without any cost.",
+    "explanation": "AWS Security Bulletins publicly provide notices about security and privacy events affecting AWS services, and the AWS Security Blog publicly shares security guidance, announcements, and best practices. Both resources are available to any user at no cost.\nAn AWS Technical Account Manager is included with qualifying paid AWS Support plans rather than being freely available to every user. The AWS Support API requires a paid Business, Enterprise On-Ramp, or Enterprise Support plan. AWS Classroom Training consists of paid, instructor-led courses and is not a free security resource available to every user.",
     "isMultiAnswer": true
   },
   {
